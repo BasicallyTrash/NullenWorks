@@ -1,6 +1,7 @@
 const filters = document.querySelector('.filters');
 const buttons = filters.querySelectorAll('button');
-const projects = document.querySelectorAll('.collection article');
+const collection = document.querySelector('.collection');
+const projects = collection.querySelectorAll('article');
 const resultCount = document.querySelector('#result-count');
 
 function showProjects(selected) {
@@ -11,9 +12,11 @@ function showProjects(selected) {
     button.setAttribute('aria-pressed', String(button === selected));
   }
   for (const project of projects) {
-    project.hidden = filter !== 'all' && project.dataset.category !== filter;
+    const categories = project.dataset.category.split(' ');
+    project.hidden = filter !== 'all' && !categories.includes(filter);
     if (!project.hidden) count++;
   }
+  collection.dataset.count = count;
   resultCount.textContent = `${count} ${count === 1 ? 'project' : 'projects'} shown`;
 }
 

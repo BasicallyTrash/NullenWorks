@@ -4,18 +4,19 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#0a0d14">
-  <meta name="description" content="Null’s portfolio of War Thunder replay tools, Python desktop apps, Roblox games and community projects.">
+  <meta name="description" content="Explore Null’s software and games, from decorating quotes and War Thunder replay tools to a co-op Christmas market on Roblox.">
   <title>NullenWorks — Software &amp; game development</title>
   <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
   <link rel="preload" href="assets/geist-latin.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="Style.css">
-  <script src="projects.js" defer></script>
+  <link rel="stylesheet" href="Style.css?v=2">
+  <script src="projects.js?v=2" defer></script>
 </head>
 <body id="top">
   <a class="skip" href="#projects" tabindex="0">Skip to projects</a>
   <svg xmlns="http://www.w3.org/2000/svg" class="symbols" aria-hidden="true">
     <symbol id="out" viewBox="0 0 20 20"><path d="M5 15 15 5M5 5h10v10"/></symbol>
     <symbol id="arrow" viewBox="0 0 20 20"><path d="M10 2.5v15M3.5 11l6.5 6.5 6.5-6.5"/></symbol>
+    <symbol id="chevron" viewBox="0 0 20 20"><path d="m5 8 5 5 5-5"/></symbol>
   </svg>
 
   <header class="wrap masthead">
@@ -39,7 +40,7 @@
       <div class="wrap">
         <div class="role">Software &amp; game developer</div>
         <h1 id="intro-heading">Hi, I’m Null<span>.</span></h1>
-        <p>I build desktop tools for War Thunder players and multiplayer games on Roblox.</p>
+        <p>I build software for decorators and War Thunder players. I also make multiplayer games on Roblox.</p>
         <a class="primary" href="#projects">View projects <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></a>
       </div>
     </section>
@@ -58,7 +59,7 @@
 
       <div class="collection">
         <article data-category="desktop" id="plotter">
-          <div class="cover"><img src="assets/plotter.png" width="208" height="114" alt=""></div>
+          <div class="cover"><img src="assets/plotter.png?v=2" width="208" height="114" alt=""></div>
           <div class="meta">C++ · Qt 6 · Desktop</div>
           <h3>WT Plotter Air Edition</h3>
           <p>Follow each aircraft’s path through a War Thunder replay. I adapted Sgambe33’s WT-Plotter, adding air and naval views, distinct aircraft markers and colour-coded trails.</p>
@@ -67,8 +68,30 @@
           </a>
         </article>
 
+        <article data-category="desktop web" id="decorating">
+          <div class="cover"><img src="assets/decorating.png" width="208" height="114" alt=""></div>
+          <div class="meta">React · TypeScript · Electron</div>
+          <h3>Decorating Quote Calculator</h3>
+          <p>Decorators enter room measurements and choose which surfaces to paint. The web and Windows apps calculate a quote that breaks down labour and materials.</p>
+          <details>
+            <summary>How pricing works <svg class="icon" aria-hidden="true"><use href="#chevron"/></svg><span>In development</span></summary>
+            <p>Each quote keeps a copy of the rates used to price it. If a decorator raises their day rate in June, a quote they saved in May still shows the price their customer saw.</p>
+          </details>
+        </article>
+
+        <article data-category="roblox" id="hearthlight">
+          <div class="cover"><img src="assets/hearthlight.png" width="208" height="114" alt=""></div>
+          <div class="meta">Roblox Studio · Luau · Co-op</div>
+          <h3>Hearthlight</h3>
+          <p>Up to four players run a Christmas market together. One can carry a delivery from the dock while another brews hot chocolate and serves visitors.</p>
+          <details>
+            <summary>How co-op works <svg class="icon" aria-hidden="true"><use href="#chevron"/></svg><span>Private project</span></summary>
+            <p>Each stall has its own stock. If two stalls sell cocoa, a delivery to one won’t refill the other. Teammates decide where to take supplies and how to spend the money they earn together.</p>
+          </details>
+        </article>
+
         <article data-category="desktop" id="statsharlie">
-          <div class="cover"><img src="assets/statsharlie.png" width="208" height="114" alt=""></div>
+          <div class="cover"><img src="assets/statsharlie.png" width="208" height="114" loading="lazy" alt=""></div>
           <div class="meta">Python · OCR · Playwright</div>
           <h3>StatSharlie</h3>
           <p>Check a whole leaderboard without typing each player’s name. My desktop app reads names from the screen, looks up their stats and saves recent results for repeat searches.</p>
@@ -77,45 +100,69 @@
           </a>
         </article>
 
-        <article data-category="roblox" id="minesweeper">
-          <div class="cover"><img src="assets/minesweeper.png" width="208" height="114" alt=""></div>
-          <div class="meta">Roblox · Luau · Multiplayer</div>
-          <h3>Brain Rot Minesweeper</h3>
-          <p>Clearing the board is only half the challenge. In my multiplayer take on Minesweeper, players can use special abilities to steal wins from one another.</p>
-          <a class="destination" aria-label="View on Roblox — Brain Rot Minesweeper" href="https://www.roblox.com/games/80212436885241/Brain-Rot-Minesweeper" target="_blank" rel="noopener noreferrer">
-            View on Roblox <svg class="icon" aria-hidden="true"><use href="#out"/></svg>
-          </a>
+        <article data-category="web" id="winter">
+          <div class="cover"><img src="assets/winter.png" width="208" height="114" loading="lazy" alt=""></div>
+          <div class="meta">TypeScript · Python · Pyodide</div>
+          <h3>Winter ML Lab</h3>
+          <p>How many hot chocolates will a market sell in the snow? This machine learning lab lets you change a forecast with a slider, then edit and run the Python behind it in your browser.</p>
+          <details>
+            <summary>Example lesson <svg class="icon" aria-hidden="true"><use href="#chevron"/></svg><span>In development</span></summary>
+            <p>In the first hour, 30 visitors buy 17 drinks. Adjust the rule until it predicts 17, then try it on an hour with 15 visitors. A rule that fits one hour can miss the next.</p>
+          </details>
         </article>
 
-        <article data-category="web" id="gamorite">
-          <div class="cover"><img src="assets/gamorite.png" width="208" height="114" loading="lazy" alt=""></div>
-          <div class="meta">Web · QA · Product feedback</div>
-          <h3>Gamorite.gg</h3>
-          <p>Gamorite helps players find communities and enter tournaments. As a QA contributor, I tested the front end, reported bugs and suggested changes to make the site easier to use.</p>
-          <a class="destination" href="https://gamorite.gg" target="_blank" rel="noopener noreferrer">
-            Visit Gamorite <svg class="icon" aria-hidden="true"><use href="#out"/></svg>
-          </a>
+        <article data-category="web" id="skyhammer">
+          <div class="cover"><img src="assets/skyhammer.png" width="208" height="114" loading="lazy" alt=""></div>
+          <div class="meta">Python · JavaScript · Match data</div>
+          <h3>SkyHammer</h3>
+          <p>Team captains can search past War Thunder tournaments by opponent or map, then open a series to check round results and available line-ups.</p>
+          <details>
+            <summary>Checking line-ups <svg class="icon" aria-hidden="true"><use href="#chevron"/></svg><span>Private project</span></summary>
+            <p>A team can register more players than it fields. The archive keeps the registered roster and each round’s participants separate. If a round has no recorded line-up, the archive marks it as unknown.</p>
+          </details>
         </article>
 
-        <article data-category="roblox" id="cafe">
-          <div class="cover"><img src="assets/cafe.png" width="208" height="114" loading="lazy" alt=""></div>
-          <div class="meta">Roblox Studio · Environment design</div>
-          <h3>Café Development Showcase</h3>
-          <p>A café template for Roblox roleplay groups. I brought together the layout and interface ideas from my earlier community games in one space that visitors can walk through.</p>
-          <a class="destination" aria-label="View on Roblox — Café Development Showcase" href="https://www.roblox.com/games/135172405005422/Cafe-Development-Showcase" target="_blank" rel="noopener noreferrer">
-            View on Roblox <svg class="icon" aria-hidden="true"><use href="#out"/></svg>
-          </a>
-        </article>
+        <div class="secondary">
+          <article data-category="roblox" id="minesweeper">
+            <div class="cover"><img src="assets/minesweeper.png" width="208" height="114" loading="lazy" alt=""></div>
+            <div class="meta">Roblox · Luau · Multiplayer</div>
+            <h3>Brain Rot Minesweeper</h3>
+            <p>A multiplayer spin on Minesweeper where players dodge mines and use special abilities to steal each other’s wins.</p>
+            <a class="destination" aria-label="View on Roblox — Brain Rot Minesweeper" href="https://www.roblox.com/games/80212436885241/Brain-Rot-Minesweeper" target="_blank" rel="noopener noreferrer">
+              View on Roblox <svg class="icon" aria-hidden="true"><use href="#out"/></svg>
+            </a>
+          </article>
 
-        <article data-category="roblox" id="training">
-          <div class="cover"><img src="assets/training.png" width="208" height="114" loading="lazy" alt=""></div>
-          <div class="meta">Roblox Studio · Level design</div>
-          <h3>Training Development Showcase</h3>
-          <p>A Roblox environment for groups that run training sessions. I built this showcase to explore how the layout of a shared space can support instructors and new members.</p>
-          <a class="destination" aria-label="View on Roblox — Training Development Showcase" href="https://www.roblox.com/games/100800099445189/Training-dev-showcase" target="_blank" rel="noopener noreferrer">
-            View on Roblox <svg class="icon" aria-hidden="true"><use href="#out"/></svg>
-          </a>
-        </article>
+          <article data-category="web" id="gamorite">
+            <div class="cover"><img src="assets/gamorite.png" width="208" height="114" loading="lazy" alt=""></div>
+            <div class="meta">Web · QA · Product feedback</div>
+            <h3>Gamorite.gg</h3>
+            <p>Gamorite helps players find communities and tournaments. I tested the front end, reported bugs and gave feedback on feature designs.</p>
+            <a class="destination" href="https://gamorite.gg" target="_blank" rel="noopener noreferrer">
+              Visit Gamorite <svg class="icon" aria-hidden="true"><use href="#out"/></svg>
+            </a>
+          </article>
+
+          <article data-category="roblox" id="cafe">
+            <div class="cover"><img src="assets/cafe.png" width="208" height="114" loading="lazy" alt=""></div>
+            <div class="meta">Roblox Studio · Environment design</div>
+            <h3>Café Development Showcase</h3>
+            <p>A walk-through café template for roleplay groups, bringing together layout and interface ideas from my earlier Roblox projects.</p>
+            <a class="destination" aria-label="View on Roblox — Café Development Showcase" href="https://www.roblox.com/games/135172405005422/Cafe-Development-Showcase" target="_blank" rel="noopener noreferrer">
+              View on Roblox <svg class="icon" aria-hidden="true"><use href="#out"/></svg>
+            </a>
+          </article>
+
+          <article data-category="roblox" id="training">
+            <div class="cover"><img src="assets/training.png" width="208" height="114" loading="lazy" alt=""></div>
+            <div class="meta">Roblox Studio · Level design</div>
+            <h3>Training Development Showcase</h3>
+            <p>A Roblox environment I designed for groups that run training sessions, with a focus on arranging shared space for instructors and new members.</p>
+            <a class="destination" aria-label="View on Roblox — Training Development Showcase" href="https://www.roblox.com/games/100800099445189/Training-dev-showcase" target="_blank" rel="noopener noreferrer">
+              View on Roblox <svg class="icon" aria-hidden="true"><use href="#out"/></svg>
+            </a>
+          </article>
+        </div>
       </div>
     </section>
 
@@ -123,7 +170,7 @@
       <div>
         <h2 id="about-heading">About me</h2>
         <p>I’m Null, the developer behind NullenWorks. I got started in the mid-2010s fixing old Roblox scripts, then studied computing at college.</p>
-        <p>Playing War Thunder gave me two problems I wanted to solve. How could I compare players without looking up each name by hand? And how could I follow several flights at once in a replay? That’s where StatSharlie and my work on WT Plotter came from.</p>
+        <p>My War Thunder projects cover different parts of a match. StatSharlie reads the leaderboard, my version of WT Plotter shows several flights on one map, and SkyHammer keeps a record of tournament rounds.</p>
       </div>
       <div id="skills">
         <h2>Skills &amp; tools</h2>
@@ -131,7 +178,7 @@
           <div><dt>Desktop</dt><dd>Python, C++, Qt 6, CMake</dd></div>
           <div><dt>Games</dt><dd>Roblox Studio, Luau, Rojo</dd></div>
           <div><dt>Automation</dt><dd>Playwright, OCR, SQLite</dd></div>
-          <div><dt>Web</dt><dd>HTML, CSS, JavaScript, UI testing</dd></div>
+          <div><dt>Web</dt><dd>React, TypeScript, HTML, CSS</dd></div>
         </dl>
       </div>
     </section>
