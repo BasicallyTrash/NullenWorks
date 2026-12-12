@@ -4,11 +4,11 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#0a0d14">
-  <meta name="description" content="Explore Null’s software and games, from decorating quotes and War Thunder replay tools to a co-op Christmas market on Roblox.">
+  <meta name="description" content="Null’s work in QA and development at Gamorite.GG, plus Decorator OS, WT Replay Studio and multiplayer games on Roblox.">
   <title>NullenWorks — Software &amp; game development</title>
   <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
   <link rel="preload" href="assets/geist-latin.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="Style.css?v=2">
+  <link rel="stylesheet" href="Style.css?v=3">
   <script src="projects.js?v=2" defer></script>
 </head>
 <body id="top">
@@ -40,7 +40,7 @@
       <div class="wrap">
         <div class="role">Software &amp; game developer</div>
         <h1 id="intro-heading">Hi, I’m Null<span>.</span></h1>
-        <p>I build software for decorators and War Thunder players. I also make multiplayer games on Roblox.</p>
+        <p>I test and build features for <strong>Gamorite.GG</strong>. My own projects include <strong>Decorator OS</strong>, replay tools and Roblox games.</p>
         <a class="primary" href="#projects">View projects <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></a>
       </div>
     </section>
@@ -58,24 +58,38 @@
       <p class="visually-hidden" role="status" id="result-count"></p>
 
       <div class="collection">
-        <article data-category="desktop" id="plotter">
-          <div class="cover"><img src="assets/plotter.png?v=2" width="208" height="114" alt=""></div>
-          <div class="meta">C++ · Qt 6 · Desktop</div>
-          <h3>WT Plotter Air Edition</h3>
-          <p>Follow each aircraft’s path through a War Thunder replay. I adapted Sgambe33’s WT-Plotter, adding air and naval views, distinct aircraft markers and colour-coded trails.</p>
-          <a class="destination" href="https://github.com/BasicallyTrash/WT-Plotter-Air-Fork" target="_blank" rel="noopener noreferrer">
-            View fork on GitHub <svg class="icon" aria-hidden="true"><use href="#out"/></svg>
-          </a>
+        <article data-category="web" id="gamorite" class="feature">
+          <div class="cover"><img src="assets/gamorite.png" width="208" height="114" alt=""></div>
+          <div>
+            <div class="meta">Current work · QA &amp; development</div>
+            <h3>Gamorite.GG</h3>
+            <p>Gamorite helps players find teammates, join gaming communities and compete in tournaments.</p>
+            <p>I test new features, reproduce bugs and write reports for the team. I also give feedback on interface designs and recently started contributing code.</p>
+            <a class="destination" href="https://gamorite.gg" target="_blank" rel="noopener noreferrer">
+              Visit Gamorite <svg class="icon" aria-hidden="true"><use href="#out"/></svg>
+            </a>
+          </div>
         </article>
 
         <article data-category="desktop web" id="decorating">
           <div class="cover"><img src="assets/decorating.png" width="208" height="114" alt=""></div>
           <div class="meta">React · TypeScript · Electron</div>
-          <h3>Decorating Quote Calculator</h3>
-          <p>Decorators enter room measurements and choose which surfaces to paint. The web and Windows apps calculate a quote that breaks down labour and materials.</p>
+          <h3>Decorator OS</h3>
+          <p>A web and Windows app for painters and decorators. Measure a room, price the labour and materials, then turn the quote into an invoice and record payments.</p>
           <details>
-            <summary>How pricing works <svg class="icon" aria-hidden="true"><use href="#chevron"/></svg><span>In development</span></summary>
-            <p>Each quote keeps a copy of the rates used to price it. If a decorator raises their day rate in June, a quote they saved in May still shows the price their customer saw.</p>
+            <summary>How billing works <svg class="icon" aria-hidden="true"><use href="#chevron"/></svg><span>In development</span></summary>
+            <p>If a decorator raises their day rate in June, an invoice for a job quoted in May still uses the agreed price. Each recorded payment reduces the balance without changing the original invoice.</p>
+          </details>
+        </article>
+
+        <article data-category="web" id="replay-studio">
+          <div class="cover"><img src="assets/replay-studio.png" width="208" height="114" alt=""></div>
+          <div class="meta">Python · JavaScript · 3D playback</div>
+          <h3>WT Replay Studio</h3>
+          <p>I built this to archive and decode old War Thunder tournament replays. The built-in viewer lets you follow an aircraft in 3D or pull back to see the whole match on a map.</p>
+          <details>
+            <summary>Inside the viewer <svg class="icon" aria-hidden="true"><use href="#chevron"/></svg><span>Private project</span></summary>
+            <p>Watch two aircraft cross paths, jump back ten seconds and follow the other one at quarter speed. You can also enter a timestamp down to the millisecond to revisit the same moment from another angle.</p>
           </details>
         </article>
 
@@ -88,6 +102,16 @@
             <summary>How co-op works <svg class="icon" aria-hidden="true"><use href="#chevron"/></svg><span>Private project</span></summary>
             <p>Each stall has its own stock. If two stalls sell cocoa, a delivery to one won’t refill the other. Teammates decide where to take supplies and how to spend the money they earn together.</p>
           </details>
+        </article>
+
+        <article data-category="desktop" id="plotter">
+          <div class="cover"><img src="assets/plotter.png?v=2" width="208" height="114" loading="lazy" alt=""></div>
+          <div class="meta">C++ · Qt 6 · Desktop</div>
+          <h3>WT Plotter Air Edition</h3>
+          <p>Follow each aircraft’s path through a War Thunder replay. I adapted Sgambe33’s WT-Plotter, adding air and naval views, distinct aircraft markers and colour-coded trails.</p>
+          <a class="destination" href="https://github.com/BasicallyTrash/WT-Plotter-Air-Fork" target="_blank" rel="noopener noreferrer">
+            View fork on GitHub <svg class="icon" aria-hidden="true"><use href="#out"/></svg>
+          </a>
         </article>
 
         <article data-category="desktop" id="statsharlie">
@@ -111,17 +135,6 @@
           </details>
         </article>
 
-        <article data-category="web" id="skyhammer">
-          <div class="cover"><img src="assets/skyhammer.png" width="208" height="114" loading="lazy" alt=""></div>
-          <div class="meta">Python · JavaScript · Match data</div>
-          <h3>SkyHammer</h3>
-          <p>Team captains can search past War Thunder tournaments by opponent or map, then open a series to check round results and available line-ups.</p>
-          <details>
-            <summary>Checking line-ups <svg class="icon" aria-hidden="true"><use href="#chevron"/></svg><span>Private project</span></summary>
-            <p>A team can register more players than it fields. The archive keeps the registered roster and each round’s participants separate. If a round has no recorded line-up, the archive marks it as unknown.</p>
-          </details>
-        </article>
-
         <div class="secondary">
           <article data-category="roblox" id="minesweeper">
             <div class="cover"><img src="assets/minesweeper.png" width="208" height="114" loading="lazy" alt=""></div>
@@ -130,16 +143,6 @@
             <p>A multiplayer spin on Minesweeper where players dodge mines and use special abilities to steal each other’s wins.</p>
             <a class="destination" aria-label="View on Roblox — Brain Rot Minesweeper" href="https://www.roblox.com/games/80212436885241/Brain-Rot-Minesweeper" target="_blank" rel="noopener noreferrer">
               View on Roblox <svg class="icon" aria-hidden="true"><use href="#out"/></svg>
-            </a>
-          </article>
-
-          <article data-category="web" id="gamorite">
-            <div class="cover"><img src="assets/gamorite.png" width="208" height="114" loading="lazy" alt=""></div>
-            <div class="meta">Web · QA · Product feedback</div>
-            <h3>Gamorite.gg</h3>
-            <p>Gamorite helps players find communities and tournaments. I tested the front end, reported bugs and gave feedback on feature designs.</p>
-            <a class="destination" href="https://gamorite.gg" target="_blank" rel="noopener noreferrer">
-              Visit Gamorite <svg class="icon" aria-hidden="true"><use href="#out"/></svg>
             </a>
           </article>
 
@@ -168,9 +171,15 @@
 
     <section class="wrap about" id="about" aria-labelledby="about-heading">
       <div>
-        <h2 id="about-heading">About me</h2>
-        <p>I’m Null, the developer behind NullenWorks. I got started in the mid-2010s fixing old Roblox scripts, then studied computing at college.</p>
-        <p>My War Thunder projects cover different parts of a match. StatSharlie reads the leaderboard, my version of WT Plotter shows several flights on one map, and SkyHammer keeps a record of tournament rounds.</p>
+        <h2 id="about-heading">About me
+          <svg class="pixel-bug" width="30" height="28" viewBox="0 0 15 14" shape-rendering="crispEdges" aria-hidden="true">
+            <path fill="#e26954" d="M3 0h2v2H3zm7 0h2v2h-2zM1 4h2v2H1zm11 0h2v2h-2zM0 8h4v1H0zm11 0h4v1h-4zM1 11h3v1H3v2H1zm10 0h3v3h-2v-2h-1z"/>
+            <path fill="#ffa56c" d="M5 2h5v1h1v3H4V3h1zM3 6h9v6h-2v1H5v-1H3z"/>
+            <path fill="#191624" d="M5 4h1v1H5zm4 0h1v1H9zM3 6h9v1H8v6H7V7H3zM5 9h1v1H5zm4 0h1v1H9z"/>
+          </svg>
+        </h2>
+        <p>I learnt to code by fixing old Roblox games. Back in the mid-2010s, that meant working out what someone else’s script was supposed to do, then figuring out why it didn’t. I went on to study computing at college.</p>
+        <p>These days I’m on both sides of a bug report. At Gamorite.GG, I turn “it broke” into a short set of steps another developer can follow. On my own projects, the developer getting that report is usually me.</p>
       </div>
       <div id="skills">
         <h2>Skills &amp; tools</h2>

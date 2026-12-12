@@ -128,6 +128,7 @@ h1 span { margin-left: .035em; color: var(--accent); }
   margin: 18px 0 30px;
   text-wrap: balance;
 }
+.intro strong { white-space: nowrap; color: var(--paper); font-weight: 590; }
 .primary {
   width: fit-content;
   padding: 13px 21px;
@@ -204,6 +205,19 @@ summary span { margin-left: auto; font-size: .8125rem; color: var(--detail); fon
 details[open] .icon { transform: rotate(180deg); }
 details p { border-left: 2px solid var(--line); padding-left: 16px; margin: 6px 0 0; }
 
+/* Give current work a full row, with the original artwork at a larger scale. */
+.feature {
+  grid-column: 1 / -1;
+  grid-row: auto;
+  grid-template: auto / 46% 1fr;
+  align-items: center;
+  column-gap: clamp(36px, 5vw, 76px);
+}
+.feature .meta { color: var(--accent); margin: 0 0 10px; }
+.feature h3 { font-size: clamp(2rem, 3vw, 2.5rem); letter-spacing: -.045em; }
+.feature p { max-width: 50ch; font-size: 1.0625rem; }
+.feature .destination { width: fit-content; }
+
 /* Show the smaller portfolio pieces as a list when browsing the full selection. */
 .secondary { display: contents; }
 @media (min-width: 1051px) {
@@ -235,6 +249,7 @@ details p { border-left: 2px solid var(--line); padding-left: 16px; margin: 6px 
   gap: clamp(50px, 9vw, 140px);
 }
 .about h2 { font-size: 2rem; margin-bottom: 22px; }
+.pixel-bug { vertical-align: middle; margin: 0 0 4px 6px; }
 .about p { font-size: 1.0625rem; }
 .about p:last-child { margin-bottom: 0; }
 dl > div { display: grid; grid-template-columns: 35% 1fr; padding: 13px 0; border-bottom: 1px solid var(--line); }
@@ -248,14 +263,15 @@ footer nav { margin-left: auto; }
 .back .icon { transform: rotate(180deg); }
 
 @media (min-width: 1051px) and (max-width: 1279px) {
-  .collection[data-count="4"] { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .collection[data-count="4"]:has(.feature[hidden]) { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 @media (min-width: 1280px) {
-  .collection[data-count="4"] { grid-template-columns: repeat(4, minmax(0, 1fr)); }
-  .collection[data-count="4"] h3 { font-size: 1.375rem; }
+  .collection[data-count="4"]:has(.feature[hidden]) { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  .collection[data-count="4"]:has(.feature[hidden]) h3 { font-size: 1.375rem; }
 }
 @media (max-width: 1050px) {
   .collection { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .feature p { font-size: 1rem; margin-block: 8px; }
   .landscape { left: auto; right: -7%; transform: none; width: 110%; }
   .intro p { max-width: 20em; }
   .about { gap: 46px; }
@@ -277,6 +293,9 @@ footer nav { margin-left: auto; }
   }
   .intro .wrap { position: relative; }
   .project-bar { flex-direction: column; align-items: flex-start; gap: 10px; margin-bottom: 22px; }
+  .feature { grid-template: auto auto / 1fr; row-gap: 22px; }
+  .feature h3 { font-size: 1.875rem; }
+  .feature p { max-width: none; }
   .about { grid-template-columns: 1fr; }
   footer { gap: 20px; }
 }

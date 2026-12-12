@@ -2,7 +2,7 @@
 
 [Open the portfolio](https://basicallytrash.github.io/NullenWorks/)
 
-My portfolio brings together desktop and web software, Roblox games and work for gaming communities. The [project gallery](https://basicallytrash.github.io/NullenWorks/#projects) describes my contribution to each one, including the changes I made to WT-Plotter and my QA work on Gamorite.
+My [portfolio](https://basicallytrash.github.io/NullenWorks/#projects) features my QA and development work at Gamorite.GG, followed by Decorator OS and WT Replay Studio. It also covers my Roblox games, desktop tools and changes to WT-Plotter.
 
 ## Running the site
 
