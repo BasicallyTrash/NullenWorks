@@ -1,45 +1,16 @@
 # NullenWorks
 
-Personal portfolio and project showcase built using GitHub Pages.
+[Open the portfolio](https://basicallytrash.github.io/NullenWorks/)
 
-This website acts as a central hub for my development work, projects, experiments, and portfolio pieces across Roblox development, Python tools, C++ applications, automation systems, and web projects.
+My portfolio brings together desktop software, Roblox games and work for gaming communities. The [project gallery](https://basicallytrash.github.io/NullenWorks/#projects) describes my contribution to each one, including the changes I made to WT-Plotter and my QA work on Gamorite.
 
----
+## Running the site
 
-## Featured Projects
+Open `index.html` locally or serve this directory over HTTP. GitHub Pages serves the static files directly. There is no build step.
 
-* WT Plotter Air Edition
-* StatSharlie
-* Mr Krabs Calculator
-* Brain Rot Minesweeper
-* Gamorite.gg
-* Roblox Cafe Development Showcase
-* Roblox Training Development Showcase
+- `index.html` contains the project descriptions, links and category labels.
+- `Style.css` controls the layout and theme.
+- `projects.js` adds category filters. All entries remain readable with scripting disabled.
+- `assets/` holds the original pixel illustrations and the [Geist font licence](assets/Geist-LICENSE.txt). The covers illustrate the projects and do not depict their actual interfaces.
 
----
-
-## Areas of Interest
-
-* Roblox Development
-* Python Development
-* C++ Applications
-* Automation Tools
-* OCR Systems
-* UI/UX Design
-* Replay Analysis & Telemetry
-* Web Projects
-* Gaming-Focused Software
-
----
-
-## Live Website
-
-https://basicallytrash.github.io/NullenWorks/
-
----
-
-## About
-
-I have around 5 years of practical development experience creating systems, tools, games, and independent projects, alongside an even longer background modifying and troubleshooting older Roblox systems dating back to the mid-2010s.
-
-My main focus is building practical, functional, and interesting projects while continuing to expand my experience across software development, automation, UI design, desktop applications, and gaming-focused tools.
+Keep asset paths relative to the site directory so the same files work under `/NullenWorks/`. Use only public destinations for project links.
